@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FREENZY — Select Your Language</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #0a0a0a;
+      font-family: 'Inter', sans-serif;
+      color: #fff;
+    }
+    .title {
+      font-family: 'Anton', sans-serif;
+      letter-spacing: 0.08em;
+    }
+    .flag {
+      transition: transform 0.25s ease;
+    }
+    .flag:hover {
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen bg-[#0E0E0E]">
+
+  <!-- Título principal -->
+  <div class="text-center">
+    <h1 class="title text-7xl mb-4 tracking-widest text-white drop-shadow-[0_4px_10px_rgba(0,0,0,0.6)]">
+      FREENZY
+    </h1>
+    <p class="text-red-600 uppercase tracking-widest text-sm mb-10">Performance & Strategy Deck 2025</p>
+    <h2 class="text-xl text-gray-300 font-medium mb-6">Select your language</h2>
+  </div>
+
+  <!-- Bandeiras / Idiomas -->
+  <div class="flex justify-center items-center gap-10">
+    <a href="index-pt.html" class="flex flex-col items-center">
+      <img src="https://flagcdn.com/w40/br.png" alt="Português" class="flag w-12 h-8 rounded shadow-md mb-2">
+      <span class="text-sm text-gray-300">Português</span>
+    </a>
+
+    <a href="index-en.html" class="flex flex-col items-center">
+      <img src="https://flagcdn.com/w40/gb.png" alt="English" class="flag w-12 h-8 rounded shadow-md mb-2">
+      <span class="text-sm text-gray-300">English</span>
+    </a>
+
+    <a href="index-es.html" class="flex flex-col items-center">
+      <img src="https://flagcdn.com/w40/es.png" alt="Español" class="flag w-12 h-8 rounded shadow-md mb-2">
+      <span class="text-sm text-gray-300">Español</span>
+    </a>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="absolute bottom-6 text-center text-xs text-gray-500 tracking-widest">
+    © 2025 Freenzy — All rights reserved
+  </footer>
+
+</body>
+</html>
